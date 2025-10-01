@@ -1,0 +1,26 @@
+{
+  "name": "ajs-node-consumer",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ben4-front/ajs-node-consumer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ben4-front/ajs-node-consumer/issues"
+  },
+  "homepage": "https://github.com/Ben4-front/ajs-node-consumer#readme",
+  "description": "",
+  "dependencies": {
+    "@ben4-front/ajs": "^1.0.0"
+  },
+    "scripts": {
+    "start": "node src/index.js"
+  }
+}
